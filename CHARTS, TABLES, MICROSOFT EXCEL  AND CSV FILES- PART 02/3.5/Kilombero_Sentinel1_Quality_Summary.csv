@@ -1,0 +1,7 @@
+system:index,expected_months,farm_id,months_with_scenes,months_with_valid_VH,months_with_valid_VV,ward,.geo
+0,60,CHITA_01,60,60,60,CHITA,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,60,CHITA_02,60,60,60,CHITA,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,60,KIDATU_FARM,60,60,60,KIDATU,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,60,SUGAR_PLANTATION,60,60,60,KIDATU,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,60,ISANGO_COCOA_FARM,60,60,60,MNGETA,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,60,KILOMBERO_PLANTATIONS_LTD,60,60,60,MNGETA,"{""type"":""MultiPoint"",""coordinates"":[]}"
